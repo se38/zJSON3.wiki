@@ -1,1 +1,2 @@
-Welcome to the zJSON3 wiki!
+Changelog
+Usage of zJSON3
